@@ -1,7 +1,6 @@
 package demo;
 
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import template.TestCase;
@@ -39,6 +38,17 @@ public class AbstractionDemoSeleniumTests extends TestCase {
         // way #3
         By logoImage = By.id("hplogo"); //locator
         boolean isLogoDisplayed = driver.findElement(logoImage).isDisplayed(); //element+action
+
+//
+//        try {
+//            driver.findElement(logoImage).click();
+//        } catch (NoSuchElementException ignored) {
+//        }
+//
+//       if (!driver.findElements(logoImage).isEmpty())
+//           driver.findElement(logoImage).click();
+
+        driver.findElement(logoImage).sendKeys("Hello");
 
         System.out.println("Is Logo Displayed: " + isLogoDisplayed);
         Assert.assertTrue(isLogoDisplayed, "Google Logo is not displayed");
