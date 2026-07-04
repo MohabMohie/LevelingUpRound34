@@ -1,0 +1,84 @@
+package demo;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebElement;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+import template.TestCase;
+
+@Test
+public class DuckDuckGoTests extends TestCase {
+
+    public void checkDuckDuckGoPageUrl() {
+        driver.get("https://duckduckgo.com");
+        By duckDuckGoLogo = By.xpath("(//a[@title='Learn about DuckDuckGo']//img)[2]");
+
+        // copy xpath (relative xpath) 21n
+        // //*[@id="__next"]/div/div/main/article/div[1]/div[1]/div[2]/div/header/div/section[1]/a/picture/img
+
+        // copy full xpath (absolute xpath) 21n
+        // html/body/div/div/div/main/article/div[1]/div[1]/div[2]/div/header/div/section[1]/a/picture/img
+
+        // xpath rules
+        //tagName[@attribute='value']
+
+        //tagName[@attribute]
+        //tagName[@attribute1][@attribute2]
+
+        //*[@attribute='value']
+
+        //parent/tagName
+        //grandParent//tagName
+
+        //  (//tagName[@attribute='value'])[index]
+
+
+        //a[@title='Learn about DuckDuckGo']/picture/img[@src][@alt]
+
+        //a[@title='Learn about DuckDuckGo']//img
+//        (//a[@title='Learn about DuckDuckGo']//img)[1]
+
+
+        var actualResult = driver.findElement(duckDuckGoLogo).isDisplayed();
+        Assert.assertTrue(actualResult, "Duck Duck Go Logo is not displayed");
+    }
+
+    /**
+     * Open Google Chrome
+     * Navigate to [https://duckduckgo.com/]
+     * Search for [Selenium WebDriver]
+     * Assert that the link of the first result is [https://www.selenium.dev/documentation/webdriver/]
+     * Close Google Chrome
+     */
+    public void searchForSeleniumWebDriverAndCheckFirstResult(){
+        // Open Google Chrome
+        // Navigate to [https://duckduckgo.com/]
+        driver.get("https://duckduckgo.com");
+        // Search for [Selenium WebDriver]
+        By searchInput =
+                By.id("searchbox_input");
+//                By.xpath("//*[@id='searchbox_input']");
+
+        // Performance
+        // Reliability, Scalability, Maintainability
+
+        // way 1
+        driver.findElement(searchInput).sendKeys("Selenium WebDriver", Keys.ENTER);
+
+//        // way 2
+//        driver.findElement(searchInput).sendKeys("Selenium WebDriver");
+//        driver.findElement(searchInput).sendKeys(Keys.ENTER);
+//
+//        // way 3
+//        WebElement searchInputElem = driver.findElement(searchInput);
+//        searchInputElem.sendKeys("Selenium WebDriver");
+//        searchInputElem.sendKeys(Keys.ENTER);
+
+        // Assert that the link of the first result is [https://www.selenium.dev/documentation/webdriver/]
+        By firstResultLabel = By.id("");
+        var actualResult = driver.findElement(firstResultLabel).getDomAttribute("");
+        Assert.assertEquals(actualResult, "https://www.selenium.dev/documentation/webdriver/", "The first result link is not as expected");
+    }
+
+}

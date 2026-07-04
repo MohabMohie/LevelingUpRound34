@@ -39,7 +39,6 @@ public class AbstractionDemoSeleniumTests extends TestCase {
         By logoImage = By.id("hplogo"); //locator
         boolean isLogoDisplayed = driver.findElement(logoImage).isDisplayed(); //element+action
 
-//
 //        try {
 //            driver.findElement(logoImage).click();
 //        } catch (NoSuchElementException ignored) {
@@ -48,7 +47,13 @@ public class AbstractionDemoSeleniumTests extends TestCase {
 //       if (!driver.findElements(logoImage).isEmpty())
 //           driver.findElement(logoImage).click();
 
-        driver.findElement(logoImage).sendKeys("Hello");
+//        driver.findElement(logoImage).sendKeys("Hello");
+
+//        driver.findElement(logoImage).getText();
+//        driver.findElement(logoImage).getAttribute("src");
+//        driver.findElement(logoImage).getDomAttribute("alt");
+//        driver.findElement(logoImage).getDomProperty("alt");
+//        driver.findElement(logoImage).getCssValue("width");
 
         System.out.println("Is Logo Displayed: " + isLogoDisplayed);
         Assert.assertTrue(isLogoDisplayed, "Google Logo is not displayed");
