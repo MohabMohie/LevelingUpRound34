@@ -2,16 +2,20 @@ package demo;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.Keys;
-import org.openqa.selenium.WebElement;
 import org.testng.Assert;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 import template.TestCase;
 
 @Test
 public class DuckDuckGoTests extends TestCase {
 
-    public void checkDuckDuckGoPageUrl() {
+    @BeforeMethod
+    public void beforeDuckDuckMethod() {
         driver.get("https://duckduckgo.com");
+    }
+
+    public void checkDuckDuckGoPageUrl() {
         By duckDuckGoLogo = By.xpath("(//a[@title='Learn about DuckDuckGo']//img)[2]");
 
         // copy xpath (relative xpath) 21n
@@ -53,8 +57,8 @@ public class DuckDuckGoTests extends TestCase {
      */
     public void searchForSeleniumWebDriverAndCheckFirstResult(){
         // Open Google Chrome
-        // Navigate to [https://duckduckgo.com/]
-        driver.get("https://duckduckgo.com");
+//        // Navigate to [https://duckduckgo.com/]
+//        driver.get("https://duckduckgo.com");
         // Search for [Selenium WebDriver]
         By searchInput =
                 By.id("searchbox_input");
