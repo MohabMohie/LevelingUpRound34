@@ -27,21 +27,24 @@ public class SynchronizationTests extends TestCase {
         // assignation (default WebDriverWait)
         wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
+        // assignation (custom FluentWait)
+        wait = new FluentWait<>(driver)
+                .withTimeout(Duration.ofSeconds(2))
+                .pollingEvery(Duration.ofMillis(250))
+                .ignoring(NotFoundException.class)
+                .ignoring(ElementNotInteractableException.class)
+                .ignoring(StaleElementReferenceException.class);
+
+        // calling
+
         // old syntax (expected condition)
         wait.until(ExpectedConditions.visibilityOfElementLocated(revealedInput));
+        driver.findElement(revealedInput).sendKeys("Hello");
 
         // new syntax (lambda expression)
         // way 1
         wait.until(d -> d.findElement(revealedInput).isDisplayed());
         driver.findElement(revealedInput).sendKeys("Hello");
-
-        // assignation (custom FluentWait)
-        wait = new FluentWait<>(driver)
-                        .withTimeout(Duration.ofSeconds(2))
-                        .pollingEvery(Duration.ofMillis(250))
-                        .ignoring(NotFoundException.class)
-                        .ignoring(ElementNotInteractableException.class)
-                        .ignoring(StaleElementReferenceException.class);
 
         // way 2
         wait.until(d -> {
