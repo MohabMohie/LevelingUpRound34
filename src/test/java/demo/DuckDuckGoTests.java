@@ -76,8 +76,8 @@ public class DuckDuckGoTests extends TestCase {
 //        searchInputElem.sendKeys(Keys.ENTER);
 
         // Assert that the link of the first result is [https://www.selenium.dev/documentation/webdriver/]
-        By firstResultLabel = By.id("");
-        var actualResult = driver.findElement(firstResultLabel).getDomAttribute("");
+        By firstResultLabel = By.xpath("(//a[@data-testid='result-extras-url-link'])[1]");
+        var actualResult = driver.findElement(firstResultLabel).getDomAttribute("href");
         Assert.assertEquals(actualResult, "https://www.selenium.dev/documentation/webdriver/", "The first result link is not as expected");
     }
 
