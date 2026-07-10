@@ -6,7 +6,7 @@ import org.openqa.selenium.support.ui.Wait;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.testng.annotations.Test;
-import template.TestCase;
+import demo.template.TestCase;
 
 import java.time.Duration;
 

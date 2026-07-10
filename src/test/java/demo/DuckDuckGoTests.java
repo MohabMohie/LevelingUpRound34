@@ -5,7 +5,7 @@ import org.openqa.selenium.Keys;
 import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
-import template.TestCase;
+import demo.template.TestCase;
 
 @Test
 public class DuckDuckGoTests extends TestCase {
@@ -32,6 +32,29 @@ public class DuckDuckGoTests extends TestCase {
 
         //*[@attribute='value']
 
+        //tagName[text()='value']
+        //tagName[text()]
+
+        //tagName[.='value']
+
+        //tagName[contains(@attribute,'value')]
+        //tagName[contains(text(),'value')]
+
+        //text()[contains(.,'value')]
+
+        //text()
+        //normalize-space()
+        //.
+
+        //xpath axes
+
+        //tagName[@attribute='value']/relationship::targetTagName[@attribute='value']
+
+        //text()[contains(., 'checkbox 1')]/preceding-sibling::input
+
+        //text()[normalize-space()='checkbox 1']/preceding-sibling::input
+
+
         //parent/tagName
         //grandParent//tagName
 
@@ -43,6 +66,11 @@ public class DuckDuckGoTests extends TestCase {
         //a[@title='Learn about DuckDuckGo']//img
 //        (//a[@title='Learn about DuckDuckGo']//img)[1]
 
+/*
+        (//td[text()='Ernst Handel']/following-sibling::td)[2]
+        (//td[text()='Ernst Handel']/parent::tr/td)[3]
+        (//tr[contains(., 'Ernst Handel')]/td)[3]
+*/
 
         var actualResult = driver.findElement(duckDuckGoLogo).isDisplayed();
         Assert.assertTrue(actualResult, "Duck Duck Go Logo is not displayed");
