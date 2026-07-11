@@ -1,6 +1,6 @@
-package botDemo.pages;
+package pages;
 
-import botDemo.ActionsBot;
+import engine.ActionsBot;
 import org.openqa.selenium.By;
 
 public class Login {

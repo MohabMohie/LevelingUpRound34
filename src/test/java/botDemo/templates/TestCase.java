@@ -1,6 +1,6 @@
 package botDemo.templates;
 
-import botDemo.ActionsBot;
+import engine.ActionsBot;
 import org.openqa.selenium.ElementNotInteractableException;
 import org.openqa.selenium.NotFoundException;
 import org.openqa.selenium.StaleElementReferenceException;

@@ -1,6 +1,6 @@
-package botDemo.pages;
+package pages;
 
-import botDemo.ActionsBot;
+import engine.ActionsBot;
 
 public class Inventory {
     String url = "https://www.saucedemo.com/inventory.html";

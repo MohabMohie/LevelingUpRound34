@@ -1,7 +1,7 @@
 package botDemo;
 
-import botDemo.pages.Inventory;
-import botDemo.pages.Login;
+import pages.Inventory;
+import pages.Login;
 import botDemo.templates.TestCase;
 import org.testng.annotations.Test;
 
