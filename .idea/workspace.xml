@@ -7,27 +7,8 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fa75275b-0568-4268-b5ef-41e7713bb584" name="Changes" comment="Add initial DuckDuckGo tests and home page class for enhanced test coverage">
-      <change afterPath="$PROJECT_DIR$/LevelingUpRound34/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/.idea/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/engine/ActionsBot.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/main/java/engine/ActionsBot.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pages/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/main/java/pages/Inventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/pages/Login.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/main/java/pages/Login.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/botDemo/SauceDemoTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/botDemo/SauceDemoTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/botDemo/templates/TestCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/botDemo/templates/TestCase.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/AbstractionDemoSeleniumTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/AbstractionDemoSeleniumTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/BasicSeleniumTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/BasicSeleniumTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/DuckDuckGoTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/DuckDuckGoTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/SynchronizationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/SynchronizationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/template/TestCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/template/TestCase.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/demo/template/TestScenario.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/demo/template/TestScenario.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/restAssuredDemo/RestAssuredTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/LevelingUpRound34/src/test/java/restAssuredDemo/RestAssuredTests.java" afterDir="false" />
+    <list default="true" id="fa75275b-0568-4268-b5ef-41e7713bb584" name="Changes" comment="readme">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,15 +51,14 @@
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
-        <option name="modeId" value="Agent" />
+        <option name="modeId" value="Ask" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
             <option name="modelValue" value="auto" />
           </model>
         </option>
-        <option name="targetType" value="BACKGROUND" />
-        <option name="worktreeMode" value="WORKSPACE" />
+        <option name="targetType" value="LOCAL" />
       </template>
     </option>
   </component>
@@ -949,7 +929,9 @@
     <MESSAGE value="Refactor package structure by renaming botDemo to engine and updating imports for improved organization" />
     <MESSAGE value="Add RestAssuredTests class and dependencies for API testing" />
     <MESSAGE value="Add initial DuckDuckGo tests and home page class for enhanced test coverage" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add initial DuckDuckGo tests and home page class for enhanced test coverage" />
+    <MESSAGE value="Refactor project structure by renaming files and updating paths for improved organization" />
+    <MESSAGE value="readme" />
+    <option name="LAST_COMMIT_MESSAGE" value="readme" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
